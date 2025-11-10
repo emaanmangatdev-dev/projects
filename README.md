@@ -1,2 +1,2 @@
-# projects
+# amna-mandalas
 pro
